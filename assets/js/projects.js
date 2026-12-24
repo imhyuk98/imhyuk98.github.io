@@ -14,9 +14,10 @@ let render_projects = (slug) => {
             image: 'assets/images/bim.jpg',
             link: 'https://tony7078.github.io/Parameter-preserving-Real-time-BIM-Rendering-via-Direct-GPU-Ray-Tracing/',
             title: 'Real-time BIM Rendering via Direct GPU Ray Tracing',
+            paper: 'https://doi.org/10.1002/cav.70159',
             demo: false,
             technologies: ['C++', 'CUDA', 'OptiX'],
-            description: "Renders large building models directly from their parametric shapes, with no mesh conversion",
+            description: "Renders large building models directly from their parametric shapes, with no mesh conversion (CAVW 2026)",
             categories: ['featured', 'research', 'cuda', 'optix']
         },
         {
@@ -79,6 +80,7 @@ let project_mapper = project => {
                         ${project.technologies.map(tech =>
                             `<span class="project-technology paragraph-text-normal">${tech}</span>`
                         ).join('')}
+                        ${project.paper ? `<a href="${project.paper}" class="project-technology project-paper"><b class="fas fa-file-alt"></b>Paper</a>` : ''}
                     </div>
 
                 </div>

@@ -232,3 +232,19 @@
 	margin-right: 7px;
 	color: #2980b9;
 }
+
+/* paper link next to the technology tags */
+.project-paper {
+	border-color: #2980b9;
+	background: #2980b9;
+	color: #fff;
+	text-decoration: none;
+}
+
+.project-paper:hover {
+	background: #20638f;
+}
+
+.project-paper b {
+	margin-right: 6px;
+}
