@@ -8,63 +8,93 @@
 <meta property="og:title" content="임재혁 Lim Jaehyuk">
 <meta property="og:description" content="고려대학교 미디어 연구실 석박사통합과정. GPU 레이 트레이싱을 연구합니다.">
 <meta property="og:url" content="https://imhyuk98.github.io/">
-<meta property="og:image" content="https://imhyuk98.github.io/images/cuda.jpg">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%231f5fa8'/></svg>">
+<meta property="og:image" content="https://imhyuk98.github.io/images/hero.jpg">
+<meta name="theme-color" content="#d5e6fd">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23182338'/></svg>">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
 <style>
+:root{--night:#182338;--sky:#d9e8fd;--soft:#b4c2d9;--gap:clamp(24px,6vw,88px)}
 *{box-sizing:border-box;margin:0}
-body{background:#fff;color:#222;font:400 16px/1.7 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
-main{max-width:800px;margin:auto;padding:72px 24px 96px}
-a{color:#1f5fa8;text-decoration:none}
-a:hover{text-decoration:underline;text-underline-offset:3px}
-a:focus-visible{outline:2px solid #1f5fa8;outline-offset:3px}
-h1{font-size:2.125rem;font-weight:700;line-height:1.3;letter-spacing:-.02em}
-h1 span{display:inline-block;margin-left:.2em;font-size:1.375rem;font-weight:400;letter-spacing:0;color:#666}
-.role{margin-top:6px;color:#555}
-.bio{margin-top:20px}
-.links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:16px}
-h2{margin:56px 0 24px;font-size:1.375rem;font-weight:700;letter-spacing:-.01em}
-article{display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:center}
-article+article{margin-top:36px}
-img{display:block;width:100%;height:auto;border-radius:4px}
-h3{font-size:1.0625rem;font-weight:600}
-.tech{color:#666;font-size:.9rem}
-article p:last-child{margin-top:8px}
-@media(max-width:640px){
-  main{padding-top:40px}
-  article{grid-template-columns:1fr;gap:14px}
-  article+article{margin-top:44px}
+body{background:var(--night);color:#fff;font:400 1.0625rem/1.75 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+img{display:block;width:100%;height:auto}
+
+.hero{position:relative;height:100svh;min-height:560px;background:var(--sky);color:var(--night);overflow:hidden}
+.hero img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:70% 0}
+.hero div{position:relative;padding:clamp(32px,8svh,96px) var(--gap)}
+h1{font-size:clamp(4rem,min(10vw,15svh),8.5rem);font-weight:800;line-height:1;letter-spacing:-.05em}
+.en{margin-top:.5em;font-size:clamp(1.25rem,2.2vw,1.75rem);font-weight:600;line-height:1.3}
+.role{margin-top:.35em;font-size:clamp(1.0625rem,1.5vw,1.25rem);line-height:1.5}
+
+.wrap{max-width:1280px;margin:auto;padding:0 var(--gap)}
+.about{display:grid;grid-template-columns:minmax(200px,300px) 1fr;gap:clamp(32px,6vw,80px);align-items:center;padding-block:clamp(72px,11vw,136px)}
+.about img{border-radius:8px}
+.about h2{font-size:clamp(1.75rem,3.6vw,2.875rem);font-weight:700;line-height:1.35;letter-spacing:-.03em}
+.about p{margin-top:20px;color:var(--soft);max-width:34em}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.links a{padding:12px 22px;border:1px solid #5b6c8b;border-radius:8px;text-decoration:none;font-weight:600}
+.links a:first-child{background:var(--sky);border-color:var(--sky);color:var(--night)}
+.links a:hover{background:#fff;border-color:#fff;color:var(--night)}
+
+article{display:grid;grid-template-columns:1.7fr 1fr;gap:clamp(28px,4vw,64px);align-items:center;padding-bottom:clamp(72px,10vw,128px)}
+article:nth-of-type(even)>a{order:1}
+article:nth-of-type(even){grid-template-columns:1fr 1.7fr}
+article img{border-radius:8px}
+h3{font-size:clamp(1.5rem,2.6vw,2.125rem);font-weight:700;line-height:1.3;letter-spacing:-.03em}
+h3 a{text-decoration:none}
+h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+article p{margin-top:14px}
+.tech{color:var(--soft);font-size:.95rem}
+@media(max-width:760px){
+  .hero img{object-position:50% 0}
+  .about,article,article:nth-of-type(even){grid-template-columns:1fr}
+  .about img{max-width:200px}
+  article:nth-of-type(even)>a{order:0}
 }
 </style>
 </head>
 <body>
-<main>
-<header>
-<h1>임재혁 <span>Lim Jaehyuk</span></h1>
-<p class="role">고려대학교 미디어 연구실, 석박사통합과정</p>
-<p class="bio">GPU 레이 트레이싱을 연구합니다.</p>
+<header class="hero">
+<picture>
+<source media="(max-aspect-ratio: 1/1)" srcset="images/hero-mobile.jpg">
+<img src="images/hero.jpg" width="1920" height="1080" alt="직접 만든 CUDA 레이 트레이서로 렌더링한 금속, 유리, 난반사 재질의 구들">
+</picture>
+<div>
+<h1>임재혁</h1>
+<p class="en">Lim Jaehyuk</p>
+<p class="role">고려대학교 미디어 연구실<br>석박사통합과정</p>
+</div>
+</header>
+
+<main class="wrap">
+<section class="about">
+<img src="images/profile.jpg" width="640" height="800" alt="임재혁 프로필 사진">
+<div>
+<h2>GPU 레이 트레이싱을<br>연구합니다</h2>
+<p>빛의 경로를 GPU에서 병렬로 계산해 장면을 그립니다. 첫 화면의 이미지도 직접 만든 CUDA 레이 트레이서로 렌더링했습니다.</p>
 <div class="links">
 <a href="mailto:imhyuk98@korea.ac.kr">imhyuk98@korea.ac.kr</a>
 <a href="https://github.com/imhyuk98">GitHub</a>
 </div>
-</header>
+</div>
+</section>
 
-<section>
-<h2>연구</h2>
+<section aria-label="연구">
 <article>
-<a href="https://github.com/imhyuk98/WebGPU"><img src="images/webgpu.jpg" width="960" height="540" alt="WebGPU 레이 트레이서로 그린 수많은 토러스"></a>
+<a href="https://github.com/imhyuk98/WebGPU"><img src="images/webgpu.jpg" width="1424" height="801" loading="lazy" alt="WebGPU 레이 트레이서로 그린 수많은 토러스"></a>
 <div>
 <h3><a href="https://github.com/imhyuk98/WebGPU">WebGPU 레이 트레이서</a></h3>
-<p class="tech">2025, TypeScript, WebGPU, WGSL</p>
 <p>브라우저에서 동작하는 레이 트레이서입니다. BVH 가속 구조, 베지어 패치와 토러스 교차 계산, 프레임 누적을 구현했습니다.</p>
+<p class="tech">2025, TypeScript, WebGPU, WGSL</p>
 </div>
 </article>
 <article>
-<a href="https://github.com/imhyuk98/rayTracing_CUDA"><img src="images/cuda.jpg" width="960" height="540" alt="CUDA 레이 트레이서로 그린 금속, 유리, 난반사 재질의 구"></a>
+<a href="https://github.com/imhyuk98/rayTracing_CUDA"><img src="images/cuda.jpg" width="1200" height="675" loading="lazy" alt="CUDA 레이 트레이서로 그린 금속, 유리, 난반사 재질의 구"></a>
 <div>
 <h3><a href="https://github.com/imhyuk98/rayTracing_CUDA">CUDA 레이 트레이서</a></h3>
-<p class="tech">2025, C++, CUDA</p>
 <p>CPU용 몬테카를로 레이 트레이서를 GPU로 옮겼습니다. 난반사, 금속, 유리 재질을 픽셀마다 병렬로 계산합니다.</p>
+<p class="tech">2025, C++, CUDA</p>
 </div>
 </article>
 </section>
