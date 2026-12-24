@@ -529,3 +529,17 @@
 	background: #2980b9;
 	flex: 1;
 }
+
+/* news, listed under about */
+.news article {
+	grid-template-columns: 110px 1fr;
+	margin-top: 14px;
+}
+
+.news p {
+	margin: 0;
+}
+
+.news a {
+	color: #20638f;
+}
