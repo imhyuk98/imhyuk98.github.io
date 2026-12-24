@@ -3,85 +3,146 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>imhyuk | GPU 레이 트레이싱</title>
-<meta name="description" content="GPU 레이 트레이싱을 연구하는 imhyuk의 소개 페이지입니다.">
-<meta property="og:title" content="imhyuk | GPU 레이 트레이싱">
-<meta property="og:description" content="GPU 레이 트레이싱을 연구합니다.">
+<title>임재혁 | 고려대학교 미디어 연구실</title>
+<meta name="description" content="고려대학교 미디어 연구실 석박사통합과정 임재혁(Lim Jaehyuk)입니다. GPU 레이 트레이싱을 연구합니다.">
+<meta property="og:title" content="임재혁 Lim Jaehyuk">
+<meta property="og:description" content="고려대학교 미디어 연구실 석박사통합과정. GPU 레이 트레이싱을 연구합니다.">
 <meta property="og:url" content="https://imhyuk98.github.io/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23d9482b'/></svg>">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<meta name="theme-color" content="#7d0a2b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%237d0a2b'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;900&display=swap">
 <style>
-:root{--bg:#e9eef2;--ink:#17222c;--sub:#50606e;--line:#c3cdd5;--accent:#b93619}
+:root{--crimson:#7d0a2b;--paper:#fff;--ink:#2b1119;--sub:#75585f}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.7 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
-main{max-width:920px;margin:auto;padding:0 24px 72px}
-canvas{display:block;width:100%;aspect-ratio:2/1}
-h1{font-size:clamp(3rem,11vw,6rem);line-height:1;letter-spacing:-.04em;font-weight:800;margin-top:8px}
-.intro{font-size:clamp(1.15rem,3vw,1.4rem);line-height:1.6;margin-top:20px;max-width:32em}
-.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.links a{padding:11px 20px;border:1.5px solid var(--ink);border-radius:6px;color:var(--ink);text-decoration:none;font-weight:600}
-.links a:first-child{background:var(--ink);color:var(--bg)}
-.links a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
-h2{font-size:1.5rem;letter-spacing:-.02em;margin:72px 0 12px}
-li{list-style:none;border-top:1px solid var(--line);padding:22px 0}
-ul{padding:0}
-li a{color:var(--ink);font-size:1.15rem;font-weight:700;text-underline-offset:4px;text-decoration-color:var(--line)}
-li a:hover{color:var(--accent)}
-li p{max-width:38em;margin-top:4px}
-li .tech{color:var(--sub);font-size:.92rem}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+body{background:var(--paper);color:var(--ink);font:400 1.0625rem/1.75 "Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+canvas{display:block;width:100%;height:clamp(300px,50svh,620px);background:var(--crimson);touch-action:pan-y}
+main{max-width:1040px;margin:auto;padding:32px 24px 80px}
+h1{font-size:clamp(1.9rem,6vw,2.75rem);font-weight:900;line-height:1.25;letter-spacing:-.02em}
+h1 span{display:inline-block}
+.role{font-size:1.15rem;line-height:1.6;margin-top:10px}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:22px}
+a{color:var(--crimson);font-weight:600;text-underline-offset:5px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+.mail{background:var(--crimson);color:#fff;text-decoration:none;padding:11px 20px;border-radius:99px}
+.mail:hover{background:var(--ink)}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.research{margin-top:64px}
+h2{font-size:1.5rem;font-weight:900;letter-spacing:-.02em}
+.research>p{margin-top:6px;max-width:36em}
+article{margin-top:32px;max-width:36em}
+h3{font-size:1.15rem;font-weight:600}
+.tech{color:var(--sub);font-size:.95rem}
+@media(min-width:800px){
+  main{padding-top:48px}
+  .research{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:80px}
+  .research>h2,.research>p{grid-column:1/-1}
+}
 </style>
 </head>
 <body>
+<canvas id="scene" role="img" aria-label="바닥에 쓴 이름 임재혁과 그 글자를 비추는 거울 구를 레이 트레이싱으로 그린 장면"></canvas>
 <main>
-<canvas id="scene" width="880" height="440" role="img" aria-label="레이 트레이싱으로 그린 구 세 개"></canvas>
-<h1>imhyuk</h1>
-<p class="intro">GPU 레이 트레이싱을 연구합니다. 위 그림은 이 페이지가 열릴 때 브라우저가 직접 광선을 추적해 그린 것입니다.</p>
+<h1><span>임재혁</span> <span>Lim Jaehyuk</span></h1>
+<p class="role">고려대학교 미디어 연구실<br>석박사통합과정</p>
 <div class="links">
+<a class="mail" href="mailto:imhyuk98@korea.ac.kr">imhyuk98@korea.ac.kr</a>
 <a href="https://github.com/imhyuk98">GitHub</a>
-<!-- 연락처를 넣으려면 아래 주석을 풀고 주소를 바꾸세요
-<a href="mailto:you@example.com">이메일</a>
--->
 </div>
 
+<section class="research">
 <h2>연구</h2>
-<ul>
-<li><a href="https://github.com/imhyuk98/WebGPU">WebGPU 레이 트레이서</a>
+<p>GPU 레이 트레이싱을 연구합니다.<span id="hint" hidden> 위 장면도 지금 이 기기의 GPU가 광선을 추적해 그리고 있습니다. 장면 위에서 손가락이나 마우스를 움직이면 조명이 따라옵니다.</span></p>
+<article>
+<h3><a href="https://github.com/imhyuk98/WebGPU">WebGPU 레이 트레이서</a></h3>
 <p>브라우저에서 동작하는 레이 트레이서입니다. BVH 가속 구조, 베지어 패치와 토러스 교차 계산, 프레임 누적을 구현했습니다.</p>
-<p class="tech">TypeScript, WebGPU, WGSL</p></li>
-<li><a href="https://github.com/imhyuk98/rayTracing_CUDA">CUDA 레이 트레이서</a>
+<p class="tech">TypeScript, WebGPU, WGSL</p>
+</article>
+<article>
+<h3><a href="https://github.com/imhyuk98/rayTracing_CUDA">CUDA 레이 트레이서</a></h3>
 <p>CPU용 몬테카를로 레이 트레이서를 GPU로 옮겼습니다. 난반사, 금속, 유리 재질을 픽셀마다 병렬로 계산합니다.</p>
-<p class="tech">C++, CUDA</p></li>
-</ul>
+<p class="tech">C++, CUDA</p>
+</article>
+</section>
 </main>
+
+<script id="frag" type="x-shader/x-fragment">
+precision highp float;
+uniform vec2 res; uniform vec3 light; uniform sampler2D name;
+const vec3 RED=vec3(.205,.003,.024); // --crimson을 선형 공간으로 바꾼 값
+vec4 ball(int i){return i==0?vec4(-.75,.85,-1.0,.85):i==1?vec4(.75,.42,-.75,.42):vec4(1.62,.24,-.2,.24);}
+float hit(vec3 o,vec3 d,vec4 s){vec3 v=o-s.xyz;float b=dot(v,d),k=b*b-dot(v,v)+s.w*s.w;if(k<0.)return -1.;return -b-sqrt(k);}
+float shadow(vec3 p){vec3 l=light-p;float D=length(l),m=1.;l/=D;
+  for(int i=0;i<3;i++){vec4 s=ball(i);vec3 v=s.xyz-p;float b=dot(v,l);
+    if(b>0.)m=min(m,smoothstep(.72,1.22,length(v-l*b)/s.w));}
+  return m;}
+vec3 env(vec3 d){float k=dot(d,normalize(light));
+  return mix(RED,vec3(.62,.36,.4),smoothstep(0.,.9,d.y))+vec3(5.)*smoothstep(.955,.965,k);}
+vec3 ground(vec3 p,float far){
+  vec2 uv=vec2((p.x+2.1)/4.2,(p.z-.02)/1.75);
+  float t=(uv.x>0.&&uv.x<1.&&uv.y>0.&&uv.y<1.)?texture2D(name,uv).r:0.;
+  vec3 l=light-p;float q=dot(l,l);
+  float lit=.22+1.15*shadow(p)*(l.y/sqrt(q))*16./(q+5.);
+  return mix(mix(RED,vec3(.92,.86,.86),t)*lit,RED,smoothstep(5.,16.,far));}
+vec3 trace(vec3 o,vec3 d){vec3 c=vec3(0.),w=vec3(1.);
+  for(int n=0;n<4;n++){float t=1e5;int id=-1;vec4 s;
+    for(int i=0;i<3;i++){float h=hit(o,d,ball(i));if(h>.001&&h<t){t=h;id=i;s=ball(i);}}
+    if(d.y<-.0005&&-o.y/d.y<t){t=-o.y/d.y;return c+w*ground(o+d*t,t);}
+    if(id<0)return c+w*(n==0?RED:env(d));
+    o+=d*t;vec3 N=(o-s.xyz)/s.w;float f=pow(1.-max(0.,-dot(d,N)),5.);
+    if(id==1){vec3 L=normalize(light-o);c+=w*vec3(.8,.55,.5)*(.16+.85*max(0.,dot(N,L)))*(1.-f);w*=.06+.6*f;}
+    else w*=mix(vec3(.9,.88,.88),vec3(1.),f);
+    d=reflect(d,N);o+=N*.002;}
+  return c+w*RED;}
+void main(){
+  vec3 o=vec3(0.,3.5,5.6),z=normalize(vec3(0.,.38,-.05)-o),x=normalize(cross(z,vec3(0,1,0))),y=cross(x,z),c=vec3(0.);
+  float S=min(res.x*.84,res.y*1.28);
+  for(int i=0;i<4;i++){vec2 j=vec2(mod(float(i),2.),floor(float(i)/2.))*.5-.25;
+    vec2 p=(gl_FragCoord.xy+j-.5*res)/S;
+    vec3 q=trace(o,normalize(p.x*x+p.y*y+1.42*z));c+=min(q,vec3(1.))/4.;}
+  c=mix(c*12.92,1.055*pow(max(c,vec3(1e-4)),vec3(1./2.4))-.055,step(.0031308,c));
+  gl_FragColor=vec4(c,1.);}
+</script>
 <script>
-// 구 세 개와 바닥을 그리는 작은 레이 트레이서
-const c=document.getElementById('scene'),g=c.getContext('2d'),W=c.width,H=c.height,img=g.createImageData(W,H);
-const S=[[0,1,0,1,[.85,.25,.14],.18],[-2.15,.75,.5,.75,[.75,.8,.84],.75],[1.85,.55,.9,.55,[.1,.3,.5],.25]];
-const BG=[233/255,238/255,242/255],L=[-.48,.77,.42];
-const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
-function hit(o,d){let t=1e9,s=null;
-  for(const q of S){const v=[o[0]-q[0],o[1]-q[1],o[2]-q[2]],b=dot(v,d),k=b*b-dot(v,v)+q[3]*q[3];
-    if(k>0){const r=-b-Math.sqrt(k);if(r>1e-3&&r<t){t=r;s=q}}}
-  return[t,s]}
-function shade(o,d,n){
-  const[t,s]=hit(o,d);
-  if(s){const p=o.map((v,i)=>v+d[i]*t),N=p.map((v,i)=>(v-s[i])/s[3]),k=2*dot(d,N),R=d.map((v,i)=>v-k*N[i]);
-    const dif=hit(p,L)[1]?0:Math.max(0,dot(N,L)),sp=dif?Math.pow(Math.max(0,dot(R,L)),60):0;
-    const ref=n?shade(p,R,n-1):BG,f=s[5]+(1-s[5])*Math.pow(1+dot(d,N),5);
-    return s[4].map((v,i)=>v*(.3+.2*N[1]+.75*dif)*(1-f)+ref[i]*f+sp*.7)}
-  if(d[1]<-1e-3){const u=-o[1]/d[1],p=o.map((v,i)=>v+d[i]*u);let m=1;
-    for(const q of S){const v=[p[0]-q[0],p[1]-q[1],p[2]-q[2]],b=dot(v,L),r=Math.sqrt(Math.max(0,dot(v,v)-b*b));
-      if(b<0)m=Math.min(m,.55+.45*Math.min(1,Math.max(0,(r/q[3]-.8)/.35)))}
-    return BG.map(v=>v*m)}
-  return BG}
-let y=0;
-(function rows(){const end=performance.now()+12;
-  while(y<H&&performance.now()<end){for(let x=0;x<W;x++){const a=[0,0,0];
-    for(let k=0;k<4;k++){const d=[(x+(k&1)*.5-W/2)/H*1.0,-(y+(k>>1)*.5-H/2)/H-.12,-1.75],l=Math.hypot(...d),q=shade([0,1.35,6.2],d.map(v=>v/l),2);
-      for(let i=0;i<3;i++)a[i]+=Math.min(1,q[i])/4}
-    const j=(y*W+x)*4;for(let i=0;i<3;i++)img.data[j+i]=a[i]*255+.5;img.data[j+3]=255}y++}
-  g.putImageData(img,0,0);if(y<H)requestAnimationFrame(rows)})();
+(async()=>{
+  const cv=document.getElementById('scene'),gl=cv.getContext('webgl',{antialias:false});
+  if(!gl)return cv.remove();
+  const pr=gl.createProgram();
+  for(const[t,src]of[[gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'],[gl.FRAGMENT_SHADER,document.getElementById('frag').textContent]]){
+    const s=gl.createShader(t);gl.shaderSource(s,src);gl.compileShader(s);gl.attachShader(pr,s)}
+  gl.linkProgram(pr);
+  if(!gl.getProgramParameter(pr,gl.LINK_STATUS))return cv.remove();
+  gl.useProgram(pr);
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0);gl.bindAttribLocation(pr,0,'a');gl.vertexAttribPointer(gl.getAttribLocation(pr,'a'),2,gl.FLOAT,false,0,0);
+
+  // 이름을 바닥에 칠할 텍스처로 만든다. 글꼴이 늦으면 기본 글꼴로 그린다
+  const font='900 400px "Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+  await Promise.race([document.fonts.load(font,'임재혁').catch(()=>{}),new Promise(r=>setTimeout(r,2500))]);
+  const tx=document.createElement('canvas');tx.width=1024;tx.height=512;
+  const g=tx.getContext('2d');g.fillRect(0,0,1024,512);g.fillStyle='#fff';g.font=font;
+  const m=g.measureText('임재혁'),w=m.actualBoundingBoxLeft+m.actualBoundingBoxRight,h=m.actualBoundingBoxAscent+m.actualBoundingBoxDescent;
+  g.scale(984/w,472/h);g.fillText('임재혁',20*w/984+m.actualBoundingBoxLeft,20*h/472+m.actualBoundingBoxAscent);
+  gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,tx);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+
+  const uR=gl.getUniformLocation(pr,'res'),uL=gl.getUniformLocation(pr,'light');
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let goal=[-2.2,1.6],pos=still?[...goal]:[4,-1],raf=0;
+  const wake=()=>{raf=raf||requestAnimationFrame(draw)};
+  function draw(){raf=0;
+    pos=pos.map((v,i)=>v+(goal[i]-v)*(still?1:.09));
+    gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(uR,cv.width,cv.height);gl.uniform3f(uL,pos[0],4,pos[1]);
+    gl.drawArrays(gl.TRIANGLES,0,3);
+    if(Math.hypot(goal[0]-pos[0],goal[1]-pos[1])>.004)wake()}
+  new ResizeObserver(()=>{const d=Math.min(devicePixelRatio,1.5);cv.width=cv.clientWidth*d;cv.height=cv.clientHeight*d;wake()}).observe(cv);
+  cv.addEventListener('pointermove',e=>{goal=[(e.offsetX/cv.clientWidth-.5)*8,(e.offsetY/cv.clientHeight-.5)*5+.8];wake()});
+  document.getElementById('hint').hidden=false;
+})();
 </script>
 </body>
 </html>
