@@ -23,6 +23,7 @@ let render_projects = (slug) => {
             image: 'assets/images/webgpu-campus.jpg',
             link: 'https://github.com/imhyuk98',
             title: 'WebGPU Renderer',
+            browser: true,
             demo: false,
             technologies: ['TypeScript', 'WebGPU', 'WGSL'],
             description: "Real-time path tracer for large building models that runs in the browser",
@@ -57,6 +58,7 @@ let project_mapper = project => {
 
                 ${project.image ? 
                     `<div class="card__image border-tlr-radius">
+                        ${project.browser ? `<div class="browser-bar"><i></i><i></i><i></i><span><b class="fas fa-globe"></b>${project.title}</span></div>` : ''}
                         <a href="${project.link}">
                             <img src="${project.image}" alt="image" id="project-image" class="border-tlr-radius">
                         </a>
