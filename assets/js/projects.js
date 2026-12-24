@@ -20,12 +20,12 @@ let render_projects = (slug) => {
             categories: ['featured', 'research', 'cuda', 'optix']
         },
         {
-            image: 'assets/images/webgpu.jpg',
-            link: 'https://github.com/imhyuk98/WebGPU',
-            title: 'WebGPU Ray Tracer',
+            image: 'assets/images/webgpu-campus.jpg',
+            link: 'https://github.com/imhyuk98',
+            title: 'WebGPU Renderer',
             demo: false,
             technologies: ['TypeScript', 'WebGPU', 'WGSL'],
-            description: "Browser ray tracer with BVH acceleration and Bézier patch and torus intersection",
+            description: "Real-time path tracer for large building models that runs in the browser",
             categories: ['featured', 'research', 'webgpu']
         },
         {
