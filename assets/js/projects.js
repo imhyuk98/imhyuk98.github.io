@@ -32,11 +32,11 @@ let render_projects = (slug) => {
         },
         {
             image: 'assets/images/webgpu-campus.jpg',
-            link: 'https://github.com/imhyuk98',
-            title: 'WebGPU Renderer',
+            link: 'assets/videos/twinrender-demo.mp4',
+            title: 'TwinRender: WebGPU Renderer',
             browser: true,
-            demo: false,
-            technologies: ['TypeScript', 'WebGPU', 'WGSL'],
+            demo: 'assets/videos/twinrender-demo.mp4',
+            technologies: ['TypeScript', 'WebGPU'],
             description: "Real-time path tracer for large building models that runs in the browser",
             categories: ['featured', 'research', 'webgpu']
         },
@@ -82,7 +82,7 @@ let project_mapper = project => {
                     <article class="card__article">
                         <h2><a href="${project.link}">${project.title}</a></h2>
         
-                        <p class="paragraph-text-normal">${project.description} ${project.demo ? `<a href="${project.demo}">Demo</a>` : ''} </p> 
+                        <p class="paragraph-text-normal">${project.description}</p> 
                     </article>
 
                                 
@@ -91,6 +91,7 @@ let project_mapper = project => {
                             `<span class="project-technology paragraph-text-normal">${tech}</span>`
                         ).join('')}
                         ${project.paper ? `<a href="${project.paper}" class="project-technology project-paper"><b class="fas fa-file-alt"></b>Paper</a>` : ''}
+                        ${project.demo ? `<a href="${project.demo}" class="project-technology project-paper"><b class="fas fa-play"></b>Demo</a>` : ''}
                     </div>
 
                 </div>

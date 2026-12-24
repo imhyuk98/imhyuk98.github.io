@@ -193,6 +193,9 @@
 }
 
 .projects-wrapper .card__meta {
+	display: flex;
+	flex-wrap: wrap;
+	row-gap: 8px;
 	margin-top: auto;
 }
 
