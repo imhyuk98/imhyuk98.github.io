@@ -1,171 +1,173 @@
 <!DOCTYPE html>
-<html lang="en">
+<!-- Based on the GPL-3.0 template used at https://github.com/tony7078/tony7078.github.io, modified 2026-12-24. See LICENSE. -->
+<html lang="en-us">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jaehyuk Lim</title>
-<meta name="description" content="Jaehyuk Lim (임재혁), integrated M.S./Ph.D. student at the Media Lab, Korea University. GPU ray tracing and real-time rendering.">
-<meta property="og:title" content="Jaehyuk Lim (임재혁)">
-<meta property="og:description" content="Integrated M.S./Ph.D. student at the Media Lab, Korea University">
-<meta property="og:url" content="https://imhyuk98.github.io/">
-<meta property="og:image" content="https://imhyuk98.github.io/images/bim.jpg">
-<meta name="theme-color" content="#3d3d3d">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%233d3d3d'/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap">
-<style>
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:#fff;color:#404040;font:400 1.25rem/1.4 "PT Sans","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
-a{color:#222;text-underline-offset:3px}
-a:focus-visible{outline:3px solid #3498db;outline-offset:3px}
-.dark{color:#fff;background:#3d3d3d url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 0 0 0 -.08'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>")}
-.dark a{color:#6cbcf0}
-
-.head{min-height:100svh;display:flex;flex-direction:column;align-items:center;text-align:center;padding:40px 24px}
-.intro{margin:auto}
-.intro img{display:block;width:176px;height:176px;margin:0 auto 22px;border:2px solid #fff;border-radius:50%}
-h1{font-size:3.5rem;line-height:1.15}
-.ko{font-size:1.5rem;margin-top:6px}
-.role{margin-top:8px}
-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-.dark nav a{width:120px;padding:7px 0;border:1px solid #bbb;border-radius:2px;color:#fff;font-size:1rem;font-weight:700;text-decoration:none}
-.dark nav a:hover{background:#fff;color:#222}
-
-section{padding:112px 24px}
-section>div{max-width:768px;margin:auto}
-h2{margin-bottom:32px;color:#222;font-size:2.5rem;line-height:1.15;text-align:center}
-.dark h2{color:#fff}
-section p+p{margin-top:28px}
-
-.skills{display:grid;grid-template-columns:307px 1fr;gap:44px}
-h3{margin-bottom:28px;font-size:1.3rem;text-align:center}
-.skills p{text-align:center}
-dl{display:grid;gap:14px}
-dl div{display:grid;grid-template-columns:130px 1fr;border-radius:3px;overflow:hidden;font-size:1.0625rem;line-height:1.3}
-dt{padding:6px 14px;background:#20638f;color:#fff;font-weight:700}
-dd{margin:0;padding:6px 14px;background:#eee;color:#333}
-
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:40px 36px;align-items:start}
-.card{background:#fff;border-radius:2px;box-shadow:0 6px 14px rgba(0,0,0,.22)}
-.card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:2px 2px 0 0}
-.card:first-child{grid-column:1/-1}
-.card:first-child img{aspect-ratio:2/1}
-.card>div{padding:26px}
-.card h3{margin:0 0 14px;font-size:1.5rem;line-height:1.2;text-align:left}
-.card h3 a{color:#444;text-decoration:none}
-.card h3 a:hover{text-decoration:underline}
-.card p{font-size:1rem}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding:0;list-style:none;font-size:1rem}
-.tags li{padding:3px 8px;border:1px solid #888;border-radius:2px}
-
-.contact{text-align:center}
-.icons{display:flex;justify-content:center;gap:20px;margin-top:40px}
-.icons a{padding:6px}
-.icons a:hover{color:#2980b9}
-.icons svg{display:block;width:32px;height:32px;fill:currentColor}
-footer{padding:0 24px 40px;text-align:center;font-size:1rem}
-
-@media(max-width:760px){
-  body{font-size:1.125rem}
-  h1{font-size:2.75rem}
-  section{padding:80px 24px}
-  .skills,.cards{grid-template-columns:1fr}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+    <meta charset="utf-8">
+    <title>Jaehyuk Lim</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link rel="stylesheet" href="vendor/css/normalize.css"/>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css" integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css?family=PT+Sans" rel="stylesheet">
+    <link rel="stylesheet" href="vendor/css/hint.base.min.css"/>
+    <link rel="stylesheet" href="vendor/css/semi-transparent-buttons.css"/>
+    <link rel="stylesheet" href="assets/css/progress.css"/>
+    <link rel="stylesheet" href="assets/css/main.css"/>
+    <link rel="stylesheet" href="assets/css/card.css"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%232980b9'/></svg>">
+    <meta name="description" content="Jaehyuk Lim (임재혁) | Integrated M.S./Ph.D. student at the Media Lab, Korea University">
+    <meta property="og:title" content="Jaehyuk Lim (임재혁)">
+    <meta property="og:description" content="Integrated M.S./Ph.D. student at the Media Lab, Korea University">
+    <meta property="og:url" content="https://imhyuk98.github.io/">
+    <meta property="og:image" content="https://imhyuk98.github.io/assets/images/bim.jpg">
 </head>
+
 <body>
-<header class="head dark">
-<div class="intro">
-<img src="images/avatar.jpg" width="480" height="480" alt="Portrait of Jaehyuk Lim">
-<h1>Jaehyuk Lim</h1>
-<p class="ko" lang="ko">임재혁</p>
-<p class="role">Integrated M.S./Ph.D. student</p>
-</div>
-<nav>
-<a href="#about">ABOUT</a>
-<a href="#skills">SKILLS</a>
-<a href="#projects">PROJECTS</a>
-<a href="#research">RESEARCH</a>
-<a href="#contact">CONTACT</a>
-</nav>
-</header>
 
-<main>
-<section id="about"><div>
-<h2>About</h2>
-<p>I am an integrated M.S./Ph.D. student in the Department of Computer Science and Engineering at <a href="https://www.korea.ac.kr/">Korea University</a>, where I am a member of the <a href="https://media.korea.ac.kr/english/people">Media Lab</a> led by Prof. JungHyun Han.</p>
-<p>My research is in GPU ray tracing and real-time rendering. My recent work renders large building models by tracing rays directly against their parametric shapes, without converting them to triangle meshes.</p>
-<p>I post my projects on <a href="https://github.com/imhyuk98">GitHub</a>. My email address is at the <a href="#contact">bottom</a> of this page.</p>
-</div></section>
+<section class="head" id="nav">
+    <div class="head-inner-wrap">
+        <div class="profile-pic-div animated">
+            <a href="#about" class="profile-pic-link"><img src="assets/images/avatar.jpg" class="profile-pic" alt="Jaehyuk Lim"/></a>
+        </div>
+        <div class="head-name head-title animated" id="head-name">Jaehyuk Lim</div>
+        <div class="head-punchline animated">Integrated M.S./Ph.D. student</div>
+        <div class="head-menu-wrap">
+            <a class="semi-transparent-button with-border nav-links" href="#about">ABOUT</a>
+            <a class="semi-transparent-button with-border nav-links" href="#skills">SKILLS</a>
+            <a class="semi-transparent-button with-border nav-links" href="#projects">PROJECTS</a>
+            <a class="semi-transparent-button with-border nav-links" href="#blog-posts">RESEARCH</a>
+            <a class="semi-transparent-button with-border nav-links" href="#extra">CONTACT</a>
+        </div>
+    </div>
+</section>
 
-<section id="skills" class="dark"><div>
-<h2>Skills</h2>
-<div class="skills">
-<div>
-<h3>Summary</h3>
-<p>I build ray tracers that run on the GPU, from native CUDA and OptiX renderers to ones that run in the browser.</p>
+<div class="section-wrapper">
+    <section class="section about" id="about">
+        <div id="about-text">
+            <div class="section-heading">About</div>
+            <p class="paragraph-text justify-text">
+                I am an integrated M.S./Ph.D. student in the Department of Computer Science and Engineering at <a href="https://www.korea.ac.kr">Korea University</a>, where I am a member of the <a href="https://media.korea.ac.kr/english/people/">Media Lab</a>, led by Prof. JungHyun Han.
+            </p>
+            <p class="paragraph-text justify-text">
+                My research is in GPU ray tracing and real-time rendering. My recent work renders large building models by tracing rays directly against their parametric shapes, without converting them to triangle meshes.
+            </p>
+            <p class="paragraph-text justify-text">
+                I post my projects on <a href="https://github.com/imhyuk98">GitHub</a>. My email address can be found at the <span class="extra-link"><a href="#extra">bottom</a></span> of this page.
+            </p>
+        </div>
+    </section>
 </div>
-<div>
-<h3>Technical</h3>
-<dl>
-<div><dt>CUDA</dt><dd>Monte Carlo ray tracing</dd></div>
-<div><dt>OptiX</dt><dd>Real-time BIM rendering</dd></div>
-<div><dt>C++</dt><dd>GPU renderers</dd></div>
-<div><dt>WebGPU</dt><dd>Compute shaders in WGSL</dd></div>
-<div><dt>TypeScript</dt><dd>Browser-based rendering</dd></div>
-</dl>
-</div>
-</div>
-</div></section>
 
-<section id="projects"><div>
-<h2>Projects</h2>
-<div class="cards">
-<article class="card">
-<a href="https://tony7078.github.io/Parameter-preserving-Real-time-BIM-Rendering-via-Direct-GPU-Ray-Tracing/"><img src="images/bim.jpg" alt="Industrial park building model rendered with direct GPU ray tracing"></a>
-<div>
-<h3><a href="https://tony7078.github.io/Parameter-preserving-Real-time-BIM-Rendering-via-Direct-GPU-Ray-Tracing/">Real-time BIM Rendering</a></h3>
-<p>Ray traces large building models directly from their parametric shapes, with no mesh conversion</p>
-<ul class="tags"><li>C++</li><li>CUDA</li><li>OptiX</li></ul>
-</div>
-</article>
-<article class="card">
-<a href="https://github.com/imhyuk98/WebGPU"><img src="images/webgpu.jpg" alt="Thousands of tori rendered by the WebGPU ray tracer"></a>
-<div>
-<h3><a href="https://github.com/imhyuk98/WebGPU">WebGPU Ray Tracer</a></h3>
-<p>Browser ray tracer with BVH acceleration, Bézier patch and torus intersection, and temporal accumulation</p>
-<ul class="tags"><li>TypeScript</li><li>WebGPU</li><li>WGSL</li></ul>
-</div>
-</article>
-<article class="card">
-<a href="https://github.com/imhyuk98/rayTracing_CUDA"><img src="images/cuda.jpg" alt="Metal, glass and diffuse spheres rendered by the CUDA ray tracer"></a>
-<div>
-<h3><a href="https://github.com/imhyuk98/rayTracing_CUDA">CUDA Ray Tracer</a></h3>
-<p>Monte Carlo ray tracer ported from CPU to GPU, with diffuse, metal and glass materials</p>
-<ul class="tags"><li>C++</li><li>CUDA</li></ul>
-</div>
-</article>
-</div>
-</div></section>
 
-<section id="research" class="dark"><div>
-<h2>Research</h2>
-<p><b>Jaehyuk Lim*</b>, Donggyu Lee*, Junghyun Han and Seung-wook Kim, <b>“Parameter-Preserving Real-time BIM Rendering via Direct GPU Ray Tracing”</b>, <i>Computer Animation and Virtual Worlds (CAVW), Vol. 37, No. 4, 2026 (CASAXR 2026)</i>, <a href="https://doi.org/10.1002/cav.70159">[Paper]</a>, <a href="https://tony7078.github.io/Parameter-preserving-Real-time-BIM-Rendering-via-Direct-GPU-Ray-Tracing/">[Project]</a></p>
-<p>* Equal contribution</p>
-</div></section>
+<div class="section-wrapper">
+    <section class="section skills" id="skills">
+        <div>
+            <div class="section-heading" id="skills-text">Skills</div>
 
-<section id="contact" class="contact"><div>
-<h2>Contact</h2>
-<p>Please feel free to write to me at <a href="mailto:imhyuk98@korea.ac.kr">imhyuk98@korea.ac.kr</a>.</p>
-<div class="icons">
-<a href="mailto:imhyuk98@korea.ac.kr" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 4h20a1 1 0 0 1 1 1v.8l-11 7-11-7V5a1 1 0 0 1 1-1zm-1 4.2 11 7 11-7V19a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1z"/></svg></a>
-<a href="https://github.com/imhyuk98" aria-label="GitHub"><svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            <div class="skills-grid">
+                <div class="what-i-do">
+                    <h3 class="center-align skills-subsection">Summary</h3>
+                    <p class="paragraph-text center-align">
+                        I'm a computer graphics researcher working on GPU ray tracing.
+                    </p>
+                    <p class="paragraph-text center-align">
+                        I build renderers in CUDA and OptiX, and ones that run in the browser with WebGPU.
+                    </p>
+                </div>
+                <div class="technical-skills">
+                    <h3 class="center-align skills-subsection">Technical</h3>
+                    <div class="progress-bars">
+                        <div class="skillbar clearfix " data-percent="90%">
+                            <div class="skillbar-title" style="background: #2980b9;"><span>C++</span></div>
+                            <div class="skillbar-bar" style="background: #3498db;"></div>
+                        </div> <!-- End Skill Bar -->
+
+                        <div class="skillbar clearfix " data-percent="90%">
+                            <div class="skillbar-title" style="background: #2980b9;"><span>CUDA</span></div>
+                            <div class="skillbar-bar" style="background: #3498db;"></div>
+                        </div> <!-- End Skill Bar -->
+
+                        <div class="skillbar clearfix " data-percent="85%">
+                            <div class="skillbar-title" style="background: #2980b9;"><span>OptiX</span></div>
+                            <div class="skillbar-bar" style="background: #3498db;"></div>
+                        </div> <!-- End Skill Bar -->
+
+                        <div class="skillbar clearfix " data-percent="85%">
+                            <div class="skillbar-title" style="background: #2980b9;"><span>WebGPU</span></div>
+                            <div class="skillbar-bar" style="background: #3498db;"></div>
+                        </div> <!-- End Skill Bar -->
+
+                        <div class="skillbar clearfix " data-percent="80%">
+                            <div class="skillbar-title" style="background: #2980b9;"><span>TypeScript</span></div>
+                            <div class="skillbar-bar" style="background: #3498db;"></div>
+                        </div> <!-- End Skill Bar -->
+
+                    </div>
+                </div> 
+            </div>
+        </div>
+    </section>
 </div>
-</div></section>
-</main>
-<footer>Jaehyuk Lim © 2026</footer>
+<div class="section-wrapper">
+    <section class="section projects" id="projects">
+        <div class="full-width">
+            <div class="section-heading" id="featured-projects-text">Projects</div>
+            
+                <div class="project-technologies">
+
+                    <a id="featured" class="semi-transparent-button with-border white-button" onclick="selected('featured')">Featured</a>
+                    <a id="all" class="semi-transparent-button with-border white-button" onclick="selected('all')">All</a>
+                    <a id="research" class="semi-transparent-button with-border white-button" onclick="selected('research')">Research</a>
+                    <a id="cuda" class="semi-transparent-button with-border white-button" onclick="selected('cuda')">CUDA</a>
+                    <a id="optix" class="semi-transparent-button with-border white-button" onclick="selected('optix')">OptiX</a>
+                    <a id="webgpu" class="semi-transparent-button with-border white-button" onclick="selected('webgpu')">WebGPU</a>
+
+                </div>
+
+            <div class="projects-wrapper">
+            <!-- filled in by js -->
+            </div>
+        </div>
+    </section>
+</div>
+<div class="section-wrapper">
+    <section class="section" id="blog-posts">
+        <div class="full-width">
+            <div class="section-heading" id="recent-posts-text">Research</div>
+            <p class="paragraph-text justify-text">
+                1. Jaehyuk Lim*, Donggyu Lee*, Junghyun Han and Seung-wook Kim <b>“Parameter-Preserving Real-time BIM Rendering via Direct GPU Ray Tracing”</b>, <i>Computer Animation and Virtual Worlds (CAVW), Vol. 37, 2026 (CASAXR 2026)</i>, <a href="https://doi.org/10.1002/cav.70159" style="color: #2980b9;">[Paper]</a>, <a href="https://tony7078.github.io/Parameter-preserving-Real-time-BIM-Rendering-via-Direct-GPU-Ray-Tracing/" style="color: #2980b9;">[Project]</a>
+            </p>
+        </div>
+    </section>
+</div>
+<div class="section-wrapper">
+    <section class="section extra" id="extra">
+        <div>
+            <div class="section-heading" id="chat-text">Contact</div>
+            <p class="paragraph-text justify-text">
+                Please feel free to write to me about research or projects: <a href="mailto:imhyuk98@korea.ac.kr">imhyuk98@korea.ac.kr</a>.
+            </p>
+            <div class="extra-links">
+                <span class="hint--bottom bottom-link" aria-label="Email">
+                    <a href="mailto:imhyuk98@korea.ac.kr"><i class="head-icon fas fa-envelope"></i></a>
+                </span>
+                <span class="hint--bottom bottom-link" aria-label="GitHub">
+                    <a href="https://github.com/imhyuk98"><i class="head-icon fab fa-github"></i></a>
+                </span>
+            </div>
+        </div>
+    </section>
+</div>
+<footer class="footer footer-text">
+    Jaehyuk Lim &copy; 2026
+</footer>
+
+<script src="vendor/js/jquery-3.3.1.js"></script>
+<script src="vendor/js/jquery.smooth-scroll.js"></script>
+<script src="vendor/js/css-polyfills.min.js"></script>
+<script src="vendor/js/flexibility.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/projects.js"></script>
+
 </body>
 </html>
