@@ -21,6 +21,16 @@ let render_projects = (slug) => {
             categories: ['featured', 'research', 'cuda', 'optix']
         },
         {
+            image: 'assets/images/geometry-compression.jpg',
+            link: 'https://tony7078.github.io/Parameter-preserving-Real-time-BIM-Rendering-via-Direct-GPU-Ray-Tracing/',
+            title: 'Parametric Geometry Compression',
+            paper: 'https://doi.org/10.1002/cav.70159',
+            demo: false,
+            technologies: ['C#', '.NET'],
+            description: "Stores surface parameters instead of triangles and each repeated shape only once. A 4.9 GB FBX scene becomes 153 MB, 32x smaller",
+            categories: ['featured', 'research']
+        },
+        {
             image: 'assets/images/webgpu-campus.jpg',
             link: 'https://github.com/imhyuk98',
             title: 'WebGPU Renderer',
