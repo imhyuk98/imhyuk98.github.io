@@ -10,6 +10,10 @@ function general_utils() {
     $('.extra-link a').smoothScroll();
     $('.profile-pic-link').smoothScroll();
 
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        $('.publication-figure video')[0].pause();
+    }
+
     $('.skillbar').each(function(){
 		$(this).find('.skillbar-bar').animate({
 			width: $(this).attr('data-percent')

@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="vendor/css/semi-transparent-buttons.css"/>
     <link rel="stylesheet" href="assets/css/progress.css"/>
     <link rel="stylesheet" href="assets/css/main.css"/>
-    <link rel="stylesheet" href="assets/css/card.css?v=93e235cf"/>
+    <link rel="stylesheet" href="assets/css/card.css?v=34fc20d8"/>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%232980b9'/></svg>">
     <meta name="description" content="Jaehyuk Lim (임재혁) | Integrated M.S./Ph.D. student at the Media Lab, Korea University">
     <meta property="og:title" content="Jaehyuk Lim (임재혁)">
@@ -35,7 +35,7 @@
             <a class="semi-transparent-button with-border nav-links" href="#about">ABOUT</a>
             <a class="semi-transparent-button with-border nav-links" href="#skills">SKILLS</a>
             <a class="semi-transparent-button with-border nav-links" href="#projects">PROJECTS</a>
-            <a class="semi-transparent-button with-border nav-links" href="#blog-posts">RESEARCH</a>
+            <a class="semi-transparent-button with-border nav-links" href="#blog-posts">PUBLICATIONS</a>
             <a class="semi-transparent-button with-border nav-links" href="#extra">CONTACT</a>
         </div>
     </div>
@@ -133,10 +133,35 @@
 <div class="section-wrapper">
     <section class="section" id="blog-posts">
         <div class="full-width">
-            <div class="section-heading" id="recent-posts-text">Research</div>
-            <p class="paragraph-text justify-text">
-                1. Jaehyuk Lim*, Donggyu Lee*, Junghyun Han and Seung-wook Kim <b>“Parameter-Preserving Real-time BIM Rendering via Direct GPU Ray Tracing”</b>, <i>Computer Animation and Virtual Worlds (CAVW), Vol. 37, 2026 (CASAXR 2026)</i>, <a href="https://doi.org/10.1002/cav.70159" style="color: #2980b9;">[Paper]</a>, <a href="https://tony7078.github.io/Parameter-preserving-Real-time-BIM-Rendering-via-Direct-GPU-Ray-Tracing/" style="color: #2980b9;">[Project]</a>
-            </p>
+            <div class="section-heading" id="recent-posts-text">Publications</div>
+            <article class="publication">
+                <a class="publication-figure" href="https://tony7078.github.io/Parameter-preserving-Real-time-BIM-Rendering-via-Direct-GPU-Ray-Tracing/" aria-label="Project page">
+                    <video src="assets/videos/bim-comparison.mp4" poster="assets/images/bim-comparison.jpg" width="1152" height="648" autoplay muted loop playsinline></video>
+                    <span>Revit</span><span>Ours</span>
+                </a>
+                <h3><a href="https://tony7078.github.io/Parameter-preserving-Real-time-BIM-Rendering-via-Direct-GPU-Ray-Tracing/">Parameter-Preserving Real-time BIM Rendering via Direct GPU Ray Tracing</a></h3>
+                <p><b>Jaehyuk Lim*</b>, <a href="https://tony7078.github.io/">Donggyu Lee</a>*, Junghyun Han†, Seung-wook Kim†</p>
+                <p><i>Computer Animation and Virtual Worlds (CAVW), Vol. 37, No. 4, 2026 (CASAXR 2026)</i></p>
+                <p class="publication-note">* Equal contribution &nbsp; † Corresponding authors</p>
+                <p class="publication-summary">BIM viewers usually convert building models to triangle meshes before drawing them. Our system keeps the original parametric shapes all the way to the GPU and traces rays against them directly. It uses less GPU memory, draws exact curved surfaces, and exports models faster than standard workflows.</p>
+                <div class="publication-links">
+                    <a href="https://doi.org/10.1002/cav.70159"><i class="fas fa-file-alt"></i>Paper</a>
+                    <a href="https://tony7078.github.io/Parameter-preserving-Real-time-BIM-Rendering-via-Direct-GPU-Ray-Tracing/"><i class="fas fa-globe"></i>Project page</a>
+                </div>
+                <details>
+                    <summary>BibTeX</summary>
+<pre>@article{lim2026parameter,
+  author  = {Lim, Jaehyuk and Lee, Donggyu and Han, Junghyun and Kim, Seung-wook},
+  title   = {Parameter-Preserving Real-time BIM Rendering via Direct GPU Ray Tracing},
+  journal = {Computer Animation and Virtual Worlds},
+  volume  = {37},
+  number  = {4},
+  pages   = {e70159},
+  year    = {2026},
+  doi     = {10.1002/cav.70159}
+}</pre>
+                </details>
+            </article>
         </div>
     </section>
 </div>
@@ -166,7 +191,7 @@
 <script src="vendor/js/jquery.smooth-scroll.js"></script>
 <script src="vendor/js/css-polyfills.min.js"></script>
 <script src="vendor/js/flexibility.js"></script>
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=45ac8fed"></script>
 <script src="assets/js/projects.js?v=a6fe33b6"></script>
 
 </body>

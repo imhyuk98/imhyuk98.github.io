@@ -248,3 +248,120 @@
 .project-paper b {
 	margin-right: 6px;
 }
+
+/* publications */
+#blog-posts {
+	padding-top: 60px;
+	padding-bottom: 60px;
+}
+
+.publication {
+	margin-top: 30px;
+	color: #fff;
+	font-size: 1.125rem;
+	line-height: 1.45;
+}
+
+.publication a {
+	color: #fff;
+}
+
+.publication p {
+	margin: 10px 0 0;
+}
+
+.publication h3 {
+	margin: 24px 0 0;
+	font-size: 1.5rem;
+	line-height: 1.25;
+}
+
+.publication h3 a {
+	text-decoration: none;
+}
+
+.publication h3 a:hover {
+	text-decoration: underline;
+}
+
+.publication-figure {
+	display: block;
+	position: relative;
+}
+
+.publication-figure video {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 2px;
+}
+
+.publication-figure span {
+	position: absolute;
+	top: 12px;
+	left: 12px;
+	padding: 3px 10px;
+	border-radius: 2px;
+	background: rgba(0, 0, 0, 0.7);
+	font-size: 1rem;
+}
+
+.publication-figure span:last-child {
+	left: auto;
+	right: 12px;
+}
+
+.publication .publication-note {
+	margin-top: 4px;
+	color: #ccc;
+	font-size: 1rem;
+}
+
+.publication .publication-summary {
+	margin-top: 18px;
+}
+
+.publication-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 22px;
+}
+
+.publication-links a {
+	padding: 7px 16px;
+	border-radius: 2px;
+	background: #2980b9;
+	text-decoration: none;
+}
+
+.publication-links a:hover {
+	background: #20638f;
+}
+
+.publication-links i {
+	margin-right: 8px;
+}
+
+.publication details {
+	margin-top: 18px;
+}
+
+.publication summary {
+	cursor: pointer;
+}
+
+.publication pre {
+	overflow-x: auto;
+	margin: 12px 0 0;
+	padding: 16px;
+	border-radius: 2px;
+	background: #222;
+	font-size: 0.875rem;
+}
+
+/* equal width for the menu buttons */
+.nav-links {
+	box-sizing: border-box;
+	min-width: 132px;
+}
