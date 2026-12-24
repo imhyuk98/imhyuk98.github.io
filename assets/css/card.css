@@ -452,3 +452,43 @@
 .experience span[lang="ko"] {
 	display: inline-block;
 }
+
+/* affiliation in the header */
+.head-department {
+	margin-top: 10px;
+	color: #fff;
+	font-size: 1.25rem;
+	line-height: 1.35;
+	text-align: center;
+}
+
+.head-school {
+	display: block;
+	width: 191px;
+	margin: 16px auto 20px;
+}
+
+.head-school img {
+	display: block;
+}
+
+/* the menu is pinned to the bottom, so keep the text above it */
+.head {
+	box-sizing: border-box;
+	padding: 30px 15px 100px;
+}
+
+.head-title {
+	display: block;
+	text-align: center;
+}
+
+.head-department {
+	text-wrap: balance;
+}
+
+@media screen and (max-width: 600px) {
+	.head {
+		padding-bottom: 190px;
+	}
+}
